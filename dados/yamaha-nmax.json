@@ -1,27 +1,27 @@
 {
   "veiculo": "Yamaha NMAX",
-  "data_atualizacao": "2026-12-08T03:56:33.057167",
+  "data_atualizacao": "2026-12-08T19:20:15.772463",
   "plataformas": [
     {
       "plataforma": "Standvirtual",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.standvirtual.com/anuncios/motos-scooters-ciclomotores?searchText=Yamaha+NMAX&sort_by=created_at_desc",
-      "data_busca": "2026-12-08T03:56:33.057167"
+      "data_busca": "2026-12-08T19:20:15.772463"
     },
     {
       "plataforma": "OLX Portugal",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.olx.pt/search/q-yamaha-nmax/",
-      "data_busca": "2026-12-08T03:56:33.057167"
+      "data_busca": "2026-12-08T19:20:15.772463"
     },
     {
       "plataforma": "Facebook Marketplace",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.facebook.com/marketplace/pt-PT/search?query=Yamaha%20NMAX&sortBy=creation_time_descending",
-      "data_busca": "2026-12-08T03:56:33.057167",
+      "data_busca": "2026-12-08T19:20:15.772463",
       "nota": "Requer JavaScript"
     }
   ]
