@@ -1,27 +1,27 @@
 {
   "veiculo": "Astra 2015",
-  "data_atualizacao": "2026-12-08T19:20:15.772463",
+  "data_atualizacao": "2026-12-09T01:06:30.188712",
   "plataformas": [
     {
       "plataforma": "Standvirtual",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.standvirtual.com/anuncios/automoveis?searchText=Opel+Astra+2015&sort_by=created_at_desc",
-      "data_busca": "2026-12-08T19:20:15.772463"
+      "data_busca": "2026-12-09T01:06:30.188712"
     },
     {
       "plataforma": "OLX Portugal",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.olx.pt/search/q-astra-2015/",
-      "data_busca": "2026-12-08T19:20:15.772463"
+      "data_busca": "2026-12-09T01:06:30.188712"
     },
     {
       "plataforma": "Facebook Marketplace",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.facebook.com/marketplace/pt-PT/search?query=Astra%202015&sortBy=creation_time_descending",
-      "data_busca": "2026-12-08T19:20:15.772463",
+      "data_busca": "2026-12-09T01:06:30.188712",
       "nota": "Requer JavaScript"
     }
   ]
