@@ -1,27 +1,27 @@
 {
   "veiculo": "BMW Série 3",
-  "data_atualizacao": "2026-12-16T17:47:49.300637",
+  "data_atualizacao": "2026-12-16T22:28:23.569898",
   "plataformas": [
     {
       "plataforma": "Standvirtual",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.standvirtual.com/anuncios/automoveis?searchText=BMW+Serie+3&sort_by=created_at_desc",
-      "data_busca": "2026-12-16T17:47:49.300637"
+      "data_busca": "2026-12-16T22:28:23.569898"
     },
     {
       "plataforma": "OLX Portugal",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.olx.pt/search/q-bmw-serie-3/",
-      "data_busca": "2026-12-16T17:47:49.300637"
+      "data_busca": "2026-12-16T22:28:23.569898"
     },
     {
       "plataforma": "Facebook Marketplace",
       "total_anuncios": 0,
       "anuncios": [],
       "url_busca": "https://www.facebook.com/marketplace/pt-PT/search?query=BMW%20S%C3%A9rie%203&sortBy=creation_time_descending",
-      "data_busca": "2026-12-16T17:47:49.300637",
+      "data_busca": "2026-12-16T22:28:23.569898",
       "nota": "Requer JavaScript"
     }
   ]
